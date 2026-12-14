@@ -10,7 +10,7 @@ import { homedir } from 'node:os'
 import { join } from 'node:path'
 import type { Context } from '@deepseek-ai/cordis'
 import { defineTool } from '@deepseek-ai/dsh-tools'
-import type { JsonValue } from '@deepseek-ai/dsh-session/types'
+import type { JsonValue } from '@deepseek-ai/dsh-util-values'
 import { ACHIEVEMENTS, checkUnlocks, emptyState, snapshot, type AchieveState } from './rules.ts'
 
 const STATE_SCHEMA_VERSION = 1

@@ -6,7 +6,7 @@
  * category alongside host-side counters.
  */
 import { createElement, useCallback, useEffect, useState } from 'react'
-import type {} from '@deepseek-ai/dsh-client-runtime/client'
+import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 
 /** POST to the achievements API (route-per-method paths, same convention as /memory/api). */
 async function api<T>(method: string, body?: unknown): Promise<T | null> {
