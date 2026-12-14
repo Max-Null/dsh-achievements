@@ -2,6 +2,12 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 与[语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.1.6] - 2026-12-15
+
+### 变更
+
+- 适配 DSH 0.3.0-rc.2 与 React 19：type-only 导入 `JsonValue` 改从 `@deepseek-ai/dsh-util-values`（`dsh-session/types` 不再导出）；client 的 `dsh-client-runtime` 类型改 `@deepseek-ai/dsh-client-ui-renderer/client`；dev 依赖对齐 0.3.0-rc.2、React 19，peer 补 0.3.0-rc.2 段。
+
 ## [0.1.5] - 2026-11-13
 
 ### Fixed
