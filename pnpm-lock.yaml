@@ -15,19 +15,19 @@ importers:
         specifier: ^1.0.2
         version: 1.0.2(@deepseek-ai/cordis@4.0.1)
       '@deepseek-ai/dsh-client-locale':
-        specifier: '>=0.3.0-rc.2 <0.4.0-0'
+        specifier: '>=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-alpha.1 <0.4.1-0'
         version: 0.3.0-rc.2(@deepseek-ai/cordis@4.0.1)
       '@deepseek-ai/dsh-client-ui-renderer':
-        specifier: '>=0.3.0-rc.2 <0.4.0-0'
+        specifier: '>=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-alpha.1 <0.4.1-0'
         version: 0.3.0-rc.2(@deepseek-ai/cordis@4.0.1)
       '@deepseek-ai/dsh-session':
-        specifier: '>=0.3.0-rc.2 <0.4.0-0'
+        specifier: '>=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-alpha.1 <0.4.1-0'
         version: 0.3.0-rc.2(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-llm@0.3.0-rc.2(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-error@0.3.0-rc.2(@deepseek-ai/cordis@4.0.1)))
       '@deepseek-ai/dsh-tools':
-        specifier: '>=0.3.0-rc.2 <0.4.0-0'
+        specifier: '>=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-alpha.1 <0.4.1-0'
         version: 0.3.0-rc.2(413ad8cd4e55132c48d584ec1cea133d)
       '@deepseek-ai/dsh-util-values':
-        specifier: '>=0.3.0-rc.2 <0.4.0-0'
+        specifier: '>=0.3.0-rc.2 <0.4.0-0 || >=0.4.0-alpha.1 <0.4.1-0'
         version: 0.3.0-rc.2(@deepseek-ai/cordis@4.0.1)
       '@types/node':
         specifier: ^26.2.0
